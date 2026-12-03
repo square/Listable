@@ -8,6 +8,8 @@
 
 ### Changed
 
+- Listable now requires iOS 17.0 or Mac Catalyst 17.0.
+
 ### Misc
 
 ### Internal

@@ -4,6 +4,8 @@
 
 Listable is a declarative list framework for iOS, which allows you to concisely create rich, live updating list based layouts which are highly customizable across many axes: padding, spacing, number of columns, alignment, etc. It's designed to be performant: Handling lists of 10k+ items without issue on most devices.
 
+Listable on `main` requires iOS 17.0 or Mac Catalyst 17.0.
+
 ```swift
 self.listView.setContent { list in
     list += Section("section-1") { section in
