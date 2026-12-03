@@ -2,7 +2,7 @@ import Foundation
 import ProjectDescription
 
 public let listableDestinations: ProjectDescription.Destinations = .iOS
-public let listableDeploymentTargets: DeploymentTargets = .iOS("15.0")
+public let listableDeploymentTargets: DeploymentTargets = .iOS("17.0")
 
 let project = Project(
     name: "ListableDevelopment",

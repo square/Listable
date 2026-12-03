@@ -6,8 +6,8 @@ let package = Package(
     name: "Listable",
     defaultLocalization: "en",
     platforms: [
-        .iOS(.v15),
-        .macCatalyst(.v15),
+        .iOS(.v17),
+        .macCatalyst(.v17),
     ],
     products: [
         .library(
