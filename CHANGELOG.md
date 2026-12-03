@@ -8,13 +8,17 @@
 
 ### Changed
 
-- Listable now requires iOS 17.0 or Mac Catalyst 17.0.
-
 ### Misc
 
 ### Internal
 
 # Past Releases
+
+# 18.0.0 - 2026-12-03
+
+### Changed
+
+- Listable now requires iOS 17.0 or Mac Catalyst 17.0.
 
 # 17.4.1 - 2026-09-21
 
