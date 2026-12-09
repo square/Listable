@@ -8,6 +8,8 @@
 
 ### Changed
 
+- `BlueprintUILists` accepts Blueprint 7 as well as Blueprint 6.
+
 ### Misc
 
 ### Internal
