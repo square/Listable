@@ -8,13 +8,17 @@
 
 ### Changed
 
-- `BlueprintUILists` accepts Blueprint 7 as well as Blueprint 6.
-
 ### Misc
 
 ### Internal
 
 # Past Releases
+
+# 18.0.1 - 2026-12-10
+
+### Changed
+
+- `BlueprintUILists` accepts Blueprint 7 as well as Blueprint 6.
 
 # 18.0.0 - 2026-12-03
 
